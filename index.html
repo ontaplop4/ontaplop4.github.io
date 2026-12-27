@@ -25,12 +25,19 @@ button:disabled{cursor:default}
 <body>
 <main id="home">
 <style>
-.top{background:var(--band);color:#fff;padding:22px 0 18px}
-.top .in{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
-h1{font-size:clamp(34px,6vw,50px)}
-#gv{margin-top:8px;font-size:16px}.who p{flex-basis:100%;background:#ffc928;color:#10293d;border-radius:10px;padding:6px 12px;font-weight:600}.who{display:flex;flex-wrap:wrap;gap:10px;flex:0 1 420px}
-.who label{font-size:14px;flex:1}.who label:first-child{flex:2}
-.who input{display:block;width:100%;font:inherit;font-size:16px;min-height:44px;border:0;border-radius:10px;padding:6px 12px;background:#fff;color:#10293d}
+.top{background:var(--band);color:#fff}
+.sch{background:light-dark(#fff,#0e3654);color:var(--ink);border-bottom:5px solid var(--sun)}
+.sch .in{display:flex;align-items:center;gap:14px;padding-block:10px}.sch svg{width:76px;flex:none}
+.sch b{display:block;font:800 clamp(19px,4.4vw,31px)/1.15 "Baloo 2",sans-serif;color:light-dark(#0a62a8,#8fd3f4)}.sch span{font-size:clamp(14px,2.6vw,17px);line-height:1.35;display:block}.sch strong{color:light-dark(#b8321a,#ffab98);white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px 32px;align-items:center;padding-block:22px 18px}
+.nv{background:#fffef8;color:#10293d;border-radius:18px;padding:16px 22px 18px;outline:3px solid #0a62a8;outline-offset:-9px;box-shadow:0 5px 0 #04335c;text-align:center}
+.nv h1{font-size:clamp(30px,5vw,42px);color:#b8321a;margin-top:6px}
+.who{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;padding:0 6px 4px}.who label{display:flex;align-items:end;gap:8px;font-weight:600;font-size:16px;white-space:nowrap;flex:1 1 250px}.who label+label{flex:0 1 130px}
+.who input{flex:1;width:100%;font:600 18px "Be Vietnam Pro",sans-serif;min-height:44px;border:0;border-bottom:3px dotted #0a62a8;border-radius:0;padding:6px 4px 2px;background:transparent;color:#0a62a8}
+#nhac{background:#ffc928;border-radius:10px;padding:6px 12px;font-weight:600;margin:8px 6px 4px}
+.hi b{font:700 25px/1.2 "Baloo 2",sans-serif}.hoa{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:16px;line-height:1.4}.hoa svg{width:42px;flex:none}
+#subs button small{display:flex;align-items:center;justify-content:center;gap:4px;font:600 14px/1.2 "Be Vietnam Pro",sans-serif;margin-top:3px}#subs small svg{width:17px}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);padding-block:16px 14px}.nv{padding-inline:16px}.hi b{font-size:22px}.sch svg{width:58px}}
 #scene{display:block;width:100%;height:clamp(240px,42vw,430px)}
 #scene text{font:700 27px "Be Vietnam Pro",sans-serif;fill:#10293d;text-anchor:middle}
 .pick{padding-block:26px 40px}
@@ -56,8 +63,13 @@ h1{font-size:clamp(34px,6vw,50px)}
 #words dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 28px;margin:0 0 12px}#words dl div{display:grid;grid-template-columns:1fr 1fr;gap:10px}#words dt{font-weight:600}#words dd{margin:0}
 #words p{margin-bottom:12px}
 </style>
-<header class="top"><div class="in"><div><h1 id="tt">Ôn tập Khoa học 4</h1><p id="tp">Cuối học kì 1 – Kết nối tri thức với cuộc sống</p><p id="gv"><b>Lớp 4H1 – Trường Tiểu học Ngọc Tố</b><br>Giáo viên: Hồng Thị Mỹ Nhung</p></div>
-<div class="who"><label>Họ và tên<input id="ten" autocomplete="off" maxlength="50"></label><label>Lớp<input id="lop" autocomplete="off" maxlength="10"></label><p id="nhac" role="alert" hidden>Em điền họ tên và lớp trước khi làm bài nhé!</p></div></div></header>
+<header class="top">
+<div class="sch"><div class="in"><svg viewBox="0 0 96 80" aria-hidden="true"><path fill="#59636f" d="M46 2h3v26h-3z"/><path fill="#d42b1e" d="M49 3h20v13H49z"/><path fill="#ffc928" d="M59 5l1.4 3h3.2l-2.5 2 .9 3.200-3-1.900-3 1.900.9-3.200-2.500-2h3.200z"/><path fill="#f3b63f" d="M8 40h80v36H8z"/><path fill="#c98a1e" d="M66 40h22v36H66z"/><path fill="#b23a24" d="M2 42l12-14h68l12 14z"/><path fill="#f9cc66" d="M34 26h28v50H34z"/><path fill="#b23a24" d="M29 30l19-13 19 13z"/><circle cx="48" cy="38" r="6" fill="#fff"/><path d="M48 34v4h3" stroke="#10293d" stroke-width="1.600" fill="none"/><path fill="#0a62a8" d="M42 52h12v24H42zM14 48h12v11H14zM70 48h12v11H70z"/></svg>
+<div><b>Trường Tiểu học Ngọc Tố</b><span>Giáo viên chủ nhiệm lớp 4H1: <strong>cô Hồng Thị Mỹ Nhung</strong></span></div></div></div>
+<div class="in hero"><div class="nv"><h1 id="tt">Ôn tập Khoa học 4</h1><p id="tp">Cuối học kì 1 – Kết nối tri thức với cuộc sống</p>
+<div class="who"><label>Họ và tên:<input id="ten" autocomplete="off" maxlength="50"></label><label>Lớp:<input id="lop" autocomplete="off" maxlength="10"></label></div>
+<p id="nhac" role="alert" hidden>Em điền họ tên và lớp trước khi làm bài nhé!</p></div>
+<div class="hi"><p><b>Chào các em lớp 4H1!</b><br>Em viết tên lên nhãn vở, chọn môn rồi cùng cô Nhung ôn bài nhé.</p><p class="hoa"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#ff8fab"><circle cx="12" cy="5.5" r="4.3"/><circle cx="18.2" cy="10" r="4.3"/><circle cx="15.8" cy="17.3" r="4.3"/><circle cx="8.2" cy="17.3" r="4.3"/><circle cx="5.8" cy="10" r="4.3"/></g><circle cx="12" cy="12" r="4" fill="#ffc928"/></svg><span id="hoa"></span></p></div></div></header>
 <div id="subs"><div class="in"><button id="m2" data-a="sub" data-v="2" aria-pressed="false">Toán</button><button id="m3" data-a="sub" data-v="3" aria-pressed="false">Tiếng Việt</button><button id="m0" data-a="sub" data-v="0" aria-pressed="false">Khoa học</button><button id="m4" data-a="sub" data-v="4" aria-pressed="false">Lịch sử và Địa lí</button><button id="m5" data-a="sub" data-v="5" aria-pressed="false">Công nghệ</button><button id="m1" data-a="sub" data-v="1" aria-pressed="false">Tiếng Anh</button><button id="m6" data-a="sub" data-v="6" aria-pressed="false">Tin học</button></div></div>
 <svg id="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cảnh hồ nước có mặt trời, mây, cây, con trâu, cái trống và bếp lửa">
 <defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="#5cbcf0"/><stop offset="1" stop-color="#d9f3fb"/></linearGradient><linearGradient id="lk" x2="0" y2="1"><stop stop-color="#3aa7dd"/><stop offset="1" stop-color="#0a62a8"/></linearGradient></defs>
@@ -535,6 +547,7 @@ let store={best:{},ten:'',lop:''};try{store={...store,...JSON.parse(localStorage
 const save=()=>{try{localStorage.setItem('kh4',JSON.stringify(store))}catch(e){}};
 const all=o=>o.startsWith('Tất cả');
 // S.m: exam|topic|essay ; L: [{i, ord}] ; A: câu trả lời ; D: đã chấm từng câu
+const HOA='<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#ff8fab"><circle cx="12" cy="5.5" r="4.3"/><circle cx="18.2" cy="10" r="4.3"/><circle cx="15.8" cy="17.3" r="4.3"/><circle cx="8.2" cy="17.3" r="4.3"/><circle cx="5.8" cy="10" r="4.3"/></g><circle cx="12" cy="12" r="4" fill="#ffc928"/></svg>';
 // ===== GỬI KẾT QUẢ: link /exec của Apps Script người nhận. Để trống thì app không gửi gì =====
 const NHAN='https://script.google.com/macros/s/AKfycbyrC0CPJ39oT3_3Ot3eCnsyqA8G7UOSrZv44lBSWKcuFPONG3x7B99OpuzAlWvDyBrTQw/exec';
 let cho=[];try{cho=JSON.parse(localStorage.getItem('kh4gui')||'[]')}catch(e){}
@@ -566,7 +579,9 @@ function start(m,t){const ix=Q.map((q,i)=>i);let L;
  S={m,t,M,L:m=='essay'?L:L.map(item),n:0,A:{},D:{},done:false,view:'q',t0:Date.now(),t1:0};draw(1)}
 function home(keep){S=null;chat();$('quiz').hidden=true;$('home').hidden=false;
  const u=SUB[M];$('tt').textContent=u.h;$('tp').textContent=u.p;$('xs').textContent=u.x;$('lt').textContent=u.l;$('et').textContent=u.et;$('es').textContent=u.es;
- SUB.forEach((z,i)=>$('m'+i).setAttribute('aria-pressed',i==M));$('scene').toggleAttribute('hidden',M!=0);$('scene2').toggleAttribute('hidden',M!=1);$('scene3').toggleAttribute('hidden',M<2);if(M>1)$('sg').innerHTML=SC[M];$('words').hidden=M!=1;
+ const no=z=>T.filter((t,i)=>i>=z.r[0]&&i<z.r[1]&&store.best[i]>=90).length;
+ SUB.forEach((z,i)=>{const b=$('m'+i);b.setAttribute('aria-pressed',i==M);b.innerHTML=`${z.nm}<small>${HOA}${no(z)}/${z.r[1]-z.r[0]}</small>`});
+ const tong=SUB.reduce((s,z)=>s+no(z),0);$('hoa').textContent=tong?`Em đã hái được ${tong} trên ${T.length} bông hoa điểm tốt.`:'Làm đúng từ 90% một chủ đề, em hái được một bông hoa điểm tốt.';$('scene').toggleAttribute('hidden',M!=0);$('scene2').toggleAttribute('hidden',M!=1);$('scene3').toggleAttribute('hidden',M<2);if(M>1)$('sg').innerHTML=SC[M];$('words').hidden=M!=1;
  $('topics').innerHTML=T.map((t,i)=>{if(i<u.r[0]||i>=u.r[1])return'';const b=store.best[i];return`<button data-a="topic" data-v="${i}"><b>${t}</b><small>${Q.filter(q=>q.t==i).length} câu${b==null?', chưa làm':', cao nhất đúng '+(+b)+'%'}</small><span class="bar"><i style="width:${+b||0}%"></i></span></button>`}).join('');if(!keep)scrollTo(0,0)}
 function qhtml(n,show){const{i,ord}=S.L[n],q=Q[i],a=S.A[n]||[],dis=show?'disabled':'';let h='';
  if(q.k=='mc')h=ord.map((o,j)=>`<button class="opt ${show?(o==q.o[0]?'ok':a[0]==o?'no':''):a[0]==o?'sel':''}" ${dis} aria-pressed="${a[0]==o}" id="o${j}" data-a="mc" data-v="${j}">${'ABCD'[j]}. ${o}${show&&o==q.o[0]?' ✓':show&&a[0]==o?' ✗':''}</button>`).join('');
@@ -605,7 +620,7 @@ function result(){const N=S.L.length,sum=S.L.reduce((s,l,i)=>s+frac(i),0),d=sum/
  const w=T.map((t,k)=>{const x=S.L.map((l,i)=>i).filter(i=>Q[S.L[i].i].t==k);return x.length?[t,Math.round(x.reduce((s,i)=>s+frac(i),0)/x.length*100)]:0}).filter(Boolean);
  const who=[store.ten,store.lop&&'lớp '+store.lop].filter(Boolean).join(', ');
  const bad=S.L.map((l,i)=>i).filter(i=>frac(i)<1);
- return`<div class="score"><strong>${num(d)}</strong><div><h2 class="q" tabindex="-1">${d>=9?'Xuất sắc!':d>=7?'Em làm tốt lắm!':d>=5?'Khá rồi, cố thêm nhé!':'Em ôn lại rồi thử lần nữa nhé!'}</h2><p>${who?esc(who)+'<br>':''}Đúng trọn vẹn ${ok} trên ${N} câu, làm trong ${min} phút</p><p id="guiT">${NHAN?'Đang gửi kết quả...':''}</p></div></div>`+(w.length>1?`<h2>Kết quả từng chủ đề</h2>${w.map(x=>`<div class="res">${x[0]}: ${x[1]}%<span class="bar"><i style="width:${x[1]}%"></i></span></div>`).join('')}`:'')+
+ return`<div class="score"><strong>${num(d)}</strong><div><h2 class="q" tabindex="-1">${S.m=='topic'&&d>=9?'Em được một bông hoa điểm tốt!':d>=9?'Xuất sắc!':d>=7?'Em làm tốt lắm!':d>=5?'Khá rồi, cố thêm nhé!':'Em ôn lại rồi thử lần nữa nhé!'}</h2><p>${who?esc(who)+'<br>':''}Đúng trọn vẹn ${ok} trên ${N} câu, làm trong ${min} phút</p><p id="guiT">${NHAN?'Đang gửi kết quả...':''}</p></div></div>`+(w.length>1?`<h2>Kết quả từng chủ đề</h2>${w.map(x=>`<div class="res">${x[0]}: ${x[1]}%<span class="bar"><i style="width:${x[1]}%"></i></span></div>`).join('')}`:'')+
  (bad.length?`<h2 style="margin-top:26px">Câu cần xem lại</h2>${bad.map(i=>`<button class="opt" style="margin-top:10px" data-a="to" data-v="${i}">Câu ${i+1}. ${Q[S.L[i].i].q}</button>`).join('')}`:'')+
  `<div class="nav"><button data-a="home">Về trang đầu</button><button class="go" data-a="again">Làm lại</button></div>`}
 function act(a,v){const n=S&&S.n,l=S&&S.L[n];let mv=0;
@@ -805,7 +820,7 @@ document.addEventListener('keydown',e=>{if(e.key=='Escape'&&C.open){C.open=false
 $('wl').innerHTML=U.map((u,k)=>`<details><summary>Unit ${k+1}: ${u.n}</summary><dl>${u.W.map(w=>`<div><dt lang="en">${w[0]}</dt><dd>${w[1]}</dd></div>`).join('')}</dl>${u.c.map(c=>`<p><b lang="en">${c[0]}</b> ${c[2]}<br><b lang="en">${c[1]}</b> ${c[3]}</p>`).join('')}</details>`).join('');
 const hash=()=>{const h=location.hash;const i=['#khoa-hoc','#tieng-anh','#toan','#tieng-viet','#lich-su-dia-li','#cong-nghe','#tin-hoc'].indexOf(h);if(i>=0){M=i;if(!S)home()}};
 hash();addEventListener('hashchange',hash);
-$('ten').value=store.ten;$('lop').value=store.lop;
+$('ten').value=store.ten;if(!store.lop)store.lop='4H1';$('lop').value=store.lop;
 const boot=d=>{if(d&&d.C)C=d.C;if(d&&d.S){S=d.S;M=S.M||0;draw()}else home()};
 const hot=window.claude&&window.claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({S,C}));
